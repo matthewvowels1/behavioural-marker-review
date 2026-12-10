@@ -7,8 +7,10 @@ reproduction behaviour; they are not independent clinical validation.
 
 The earlier full release passed 22,192 structural, linkage, privacy and integrity
 checks. Its seven CSVs contain 1,213 participants and 354 participant columns.
-All seven files downloaded without signing in from the linked Drive folder and
-matched the verified release byte for byte.
+All eight files (the seven CSVs and `splits.json.gz`) downloaded without signing
+in from the linked Drive folder and matched the verified release byte for byte.
+The split file is 8,283,777 bytes and has SHA-256
+`1b67e40263873c363e7fba0314d96a2460dc9077e50178247499b0f4d4d1e754`.
 
 Using this repository's separate code/data layout, a clean Python 3.10 installation
 successfully rebuilt the report and checked:

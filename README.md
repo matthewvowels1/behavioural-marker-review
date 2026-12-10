@@ -26,9 +26,7 @@ If automatic downloading fails, download the files from Drive and run `python se
 
 ## Retrain one analysis
 
-Fresh training also needs **splits.json.gz** in the data folder. It records the original participant groups and test splits; it belongs with the data, not in GitHub. It cannot be replaced by a new random split if the aim is exact reproduction.
-
-If the downloader reports that this file is missing from Drive, obtain it from the maintainer. The seven CSV files are enough to rebuild the report, but fresh training must wait for the original split file.
+The Drive folder includes **splits.json.gz**, which records the original participant groups and test splits. The setup command downloads and verifies it alongside the seven CSV files. It cannot be replaced by a new random split if the aim is exact reproduction.
 
 ```sh
 python setup_data.py --training
