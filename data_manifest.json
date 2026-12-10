@@ -1,0 +1,54 @@
+{
+  "release": "2026-12-10",
+  "drive_folder": "https://drive.google.com/drive/folders/1hrXHkLrwTHDT8QB0VW7CV80bpPE5MunK",
+  "files": {
+    "codebook.csv": {
+      "sha256": "3ece5bdb8f70aa57ddd9f6ac4e578a8968568c96d63acb24c9065acc2ac4596e",
+      "bytes": 110564,
+      "needed_for": "report",
+      "drive_id": "1zDFNiljs87w3nHTcXvEv7EI09bGR6UcY"
+    },
+    "expected_reliability.csv": {
+      "sha256": "212a20f3d1337ac39e6742d7de336f2bd769c299d817553fa764a174dfa45872",
+      "bytes": 1202,
+      "needed_for": "report",
+      "drive_id": "1EsbvVyn0cEqt4z0PYCL9F2ipWUoierfk"
+    },
+    "figure_points.csv": {
+      "sha256": "dbeb13008427b099390f71a7f843465df0f543190b82250d1cb2757f49ea2024",
+      "bytes": 191372,
+      "needed_for": "report",
+      "drive_id": "1L-Aw5IMjECEAoyMrEhNZDmdkfVRW9-FH"
+    },
+    "model_results.csv": {
+      "sha256": "a728977c3f8d8a4ca96cb4a012b70eb51f7b640d930600b7b557cdcf5c8af805",
+      "bytes": 4002488,
+      "needed_for": "report",
+      "drive_id": "1D0QR2YzVUvKv-KwISwdZjiyMgCG-UvCS"
+    },
+    "paper_tables.csv": {
+      "sha256": "8bcc9dac0209c4202b9e08aba41fb17b9b530d7c920ab961fdc7f70a6f533d35",
+      "bytes": 629175,
+      "needed_for": "report",
+      "drive_id": "14nBQy_YyFWQitc3mtHmgaTCx1PvEBCnK"
+    },
+    "participants.csv": {
+      "sha256": "f1a140483872e834f3f3d21100925c72e95772b650e658100ef96555dc6e116d",
+      "bytes": 4186194,
+      "needed_for": "report",
+      "drive_id": "1bScFy8LKTGFOn-Ge8Cmjl7xAJRun6z14"
+    },
+    "splits.json.gz": {
+      "sha256": "1b67e40263873c363e7fba0314d96a2460dc9077e50178247499b0f4d4d1e754",
+      "bytes": 8283777,
+      "needed_for": "training",
+      "drive_id": null
+    },
+    "test_predictions.csv": {
+      "sha256": "294cf5d1d56ec373c189846f46b270d8d567ab5cf06d398548a90de4f55782d3",
+      "bytes": 52055502,
+      "needed_for": "report",
+      "drive_id": "1tUc8VtI65EZbdtlZVUGFGoC7w2_L5Fn7"
+    }
+  }
+}

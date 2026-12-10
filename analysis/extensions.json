@@ -1,0 +1,711 @@
+{
+  "entries": [
+    {
+      "id": "X001",
+      "analysis_id": "A1498",
+      "method": "tabnet",
+      "grid": "E01",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": null,
+      "source_config_sha256": "18fbc9d147caee282263bd3ddbdab9609f6ce5531fc5c5f3ecf25a469e534de4"
+    },
+    {
+      "id": "X002",
+      "analysis_id": "A0829",
+      "method": "tabnet",
+      "grid": "E01",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": null,
+      "source_config_sha256": "18fbc9d147caee282263bd3ddbdab9609f6ce5531fc5c5f3ecf25a469e534de4"
+    },
+    {
+      "id": "X003",
+      "analysis_id": "A0607",
+      "method": "tabnet",
+      "grid": "E01",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": null,
+      "source_config_sha256": "18fbc9d147caee282263bd3ddbdab9609f6ce5531fc5c5f3ecf25a469e534de4"
+    },
+    {
+      "id": "X004",
+      "analysis_id": "A2572",
+      "method": "tabnet",
+      "grid": "E01",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": null,
+      "source_config_sha256": "18fbc9d147caee282263bd3ddbdab9609f6ce5531fc5c5f3ecf25a469e534de4"
+    },
+    {
+      "id": "X005",
+      "analysis_id": "A1498",
+      "method": "tabpfn",
+      "grid": "E02",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988",
+      "source_config_sha256": "4f92fd86c8f5ef67d7f81ee17e1cb6e8fd935d02c65bc4e1d7d3a823caffa6b2"
+    },
+    {
+      "id": "X006",
+      "analysis_id": "A0829",
+      "method": "tabpfn",
+      "grid": "E02",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988",
+      "source_config_sha256": "4f92fd86c8f5ef67d7f81ee17e1cb6e8fd935d02c65bc4e1d7d3a823caffa6b2"
+    },
+    {
+      "id": "X007",
+      "analysis_id": "A0607",
+      "method": "tabpfn",
+      "grid": "E02",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988",
+      "source_config_sha256": "4f92fd86c8f5ef67d7f81ee17e1cb6e8fd935d02c65bc4e1d7d3a823caffa6b2"
+    },
+    {
+      "id": "X008",
+      "analysis_id": "A2572",
+      "method": "tabpfn",
+      "grid": "E02",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988",
+      "source_config_sha256": "4f92fd86c8f5ef67d7f81ee17e1cb6e8fd935d02c65bc4e1d7d3a823caffa6b2"
+    },
+    {
+      "id": "X009",
+      "analysis_id": "A2456",
+      "method": "ensemble",
+      "grid": "E03",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": null,
+      "source_config_sha256": "b796927c4545b0e9c04dd27399d107b1ce4c2f045bc6e1fbc282d340beee8967"
+    },
+    {
+      "id": "X010",
+      "analysis_id": "A2542",
+      "method": "ensemble",
+      "grid": "E03",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": null,
+      "source_config_sha256": "b796927c4545b0e9c04dd27399d107b1ce4c2f045bc6e1fbc282d340beee8967"
+    },
+    {
+      "id": "X011",
+      "analysis_id": "A2374",
+      "method": "ensemble",
+      "grid": "E03",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": null,
+      "source_config_sha256": "b796927c4545b0e9c04dd27399d107b1ce4c2f045bc6e1fbc282d340beee8967"
+    },
+    {
+      "id": "X012",
+      "analysis_id": "A1906",
+      "method": "ensemble",
+      "grid": "E03",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": null,
+      "source_config_sha256": "b796927c4545b0e9c04dd27399d107b1ce4c2f045bc6e1fbc282d340beee8967"
+    },
+    {
+      "id": "X013",
+      "analysis_id": "A0894",
+      "method": "ensemble",
+      "grid": "E03",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": null,
+      "source_config_sha256": "b796927c4545b0e9c04dd27399d107b1ce4c2f045bc6e1fbc282d340beee8967"
+    },
+    {
+      "id": "X014",
+      "analysis_id": "A1082",
+      "method": "ensemble",
+      "grid": "E03",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": null,
+      "source_config_sha256": "b796927c4545b0e9c04dd27399d107b1ce4c2f045bc6e1fbc282d340beee8967"
+    },
+    {
+      "id": "X015",
+      "analysis_id": "A2613",
+      "method": "ensemble",
+      "grid": "E03",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": null,
+      "source_config_sha256": "b796927c4545b0e9c04dd27399d107b1ce4c2f045bc6e1fbc282d340beee8967"
+    },
+    {
+      "id": "X016",
+      "analysis_id": "A2614",
+      "method": "ensemble",
+      "grid": "E03",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": null,
+      "source_config_sha256": "b796927c4545b0e9c04dd27399d107b1ce4c2f045bc6e1fbc282d340beee8967"
+    },
+    {
+      "id": "X017",
+      "analysis_id": "A0621",
+      "method": "tabnet",
+      "grid": "E04",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": null,
+      "source_config_sha256": "659cf07e2fe6c47f5ec775e67663cfe9769675b5b24e04583d1b011d01a74fda"
+    },
+    {
+      "id": "X018",
+      "analysis_id": "A2456",
+      "method": "tabnet",
+      "grid": "E04",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": null,
+      "source_config_sha256": "659cf07e2fe6c47f5ec775e67663cfe9769675b5b24e04583d1b011d01a74fda"
+    },
+    {
+      "id": "X019",
+      "analysis_id": "A0621",
+      "method": "tabpfn",
+      "grid": "E05",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988",
+      "source_config_sha256": "5115db354e31c2cc92b3a9e215baabaeba9b7b9a06dabea59d63aab3117e90d4"
+    },
+    {
+      "id": "X020",
+      "analysis_id": "A2456",
+      "method": "tabpfn",
+      "grid": "E05",
+      "original_completed_outer_folds": 15,
+      "checkpoint_sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988",
+      "source_config_sha256": "5115db354e31c2cc92b3a9e215baabaeba9b7b9a06dabea59d63aab3117e90d4"
+    }
+  ],
+  "grids": {
+    "E01": [
+      {
+        "id": "tabnet_01_pca16",
+        "family": "tabnet",
+        "width": 8,
+        "n_steps": 3,
+        "learning_rate": 0.02,
+        "epochs": 50,
+        "lambda_sparse": 0.001,
+        "pca_components": 16
+      },
+      {
+        "id": "tabnet_01_pca32",
+        "family": "tabnet",
+        "width": 8,
+        "n_steps": 3,
+        "learning_rate": 0.02,
+        "epochs": 50,
+        "lambda_sparse": 0.001,
+        "pca_components": 32
+      },
+      {
+        "id": "tabnet_02_pca16",
+        "family": "tabnet",
+        "width": 8,
+        "n_steps": 3,
+        "learning_rate": 0.02,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 16
+      },
+      {
+        "id": "tabnet_02_pca32",
+        "family": "tabnet",
+        "width": 8,
+        "n_steps": 3,
+        "learning_rate": 0.02,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 32
+      },
+      {
+        "id": "tabnet_03_pca16",
+        "family": "tabnet",
+        "width": 16,
+        "n_steps": 3,
+        "learning_rate": 0.01,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 16
+      },
+      {
+        "id": "tabnet_03_pca32",
+        "family": "tabnet",
+        "width": 16,
+        "n_steps": 3,
+        "learning_rate": 0.01,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 32
+      },
+      {
+        "id": "tabnet_04_pca16",
+        "family": "tabnet",
+        "width": 16,
+        "n_steps": 5,
+        "learning_rate": 0.02,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 16
+      },
+      {
+        "id": "tabnet_04_pca32",
+        "family": "tabnet",
+        "width": 16,
+        "n_steps": 5,
+        "learning_rate": 0.02,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 32
+      },
+      {
+        "id": "tabnet_05_pca16",
+        "family": "tabnet",
+        "width": 32,
+        "n_steps": 3,
+        "learning_rate": 0.01,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 16
+      },
+      {
+        "id": "tabnet_05_pca32",
+        "family": "tabnet",
+        "width": 32,
+        "n_steps": 3,
+        "learning_rate": 0.01,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 32
+      },
+      {
+        "id": "tabnet_06_pca16",
+        "family": "tabnet",
+        "width": 32,
+        "n_steps": 5,
+        "learning_rate": 0.005,
+        "epochs": 300,
+        "lambda_sparse": 0.001,
+        "pca_components": 16
+      },
+      {
+        "id": "tabnet_06_pca32",
+        "family": "tabnet",
+        "width": 32,
+        "n_steps": 5,
+        "learning_rate": 0.005,
+        "epochs": 300,
+        "lambda_sparse": 0.001,
+        "pca_components": 32
+      }
+    ],
+    "E02": [
+      {
+        "id": "tabpfn_e4_pca16",
+        "family": "tabpfn",
+        "n_estimators": 4,
+        "pca_components": 16
+      },
+      {
+        "id": "tabpfn_e4_pca32",
+        "family": "tabpfn",
+        "n_estimators": 4,
+        "pca_components": 32
+      },
+      {
+        "id": "tabpfn_e4_pca64",
+        "family": "tabpfn",
+        "n_estimators": 4,
+        "pca_components": 64
+      },
+      {
+        "id": "tabpfn_e8_pca16",
+        "family": "tabpfn",
+        "n_estimators": 8,
+        "pca_components": 16
+      },
+      {
+        "id": "tabpfn_e8_pca32",
+        "family": "tabpfn",
+        "n_estimators": 8,
+        "pca_components": 32
+      },
+      {
+        "id": "tabpfn_e8_pca64",
+        "family": "tabpfn",
+        "n_estimators": 8,
+        "pca_components": 64
+      },
+      {
+        "id": "tabpfn_e16_pca16",
+        "family": "tabpfn",
+        "n_estimators": 16,
+        "pca_components": 16
+      },
+      {
+        "id": "tabpfn_e16_pca32",
+        "family": "tabpfn",
+        "n_estimators": 16,
+        "pca_components": 32
+      },
+      {
+        "id": "tabpfn_e16_pca64",
+        "family": "tabpfn",
+        "n_estimators": 16,
+        "pca_components": 64
+      }
+    ],
+    "E03": [
+      {
+        "id": "linear_01",
+        "family": "linear",
+        "C": 0.01,
+        "alpha": 0.1
+      },
+      {
+        "id": "linear_02",
+        "family": "linear",
+        "C": 0.1,
+        "alpha": 1.0
+      },
+      {
+        "id": "linear_03",
+        "family": "linear",
+        "C": 1.0,
+        "alpha": 10.0
+      },
+      {
+        "id": "linear_04",
+        "family": "linear",
+        "C": 10.0,
+        "alpha": 100.0
+      },
+      {
+        "id": "svm_01",
+        "family": "svm",
+        "C": 0.1,
+        "gamma": "scale"
+      },
+      {
+        "id": "svm_02",
+        "family": "svm",
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      {
+        "id": "svm_03",
+        "family": "svm",
+        "C": 10.0,
+        "gamma": "scale"
+      },
+      {
+        "id": "svm_04",
+        "family": "svm",
+        "C": 1.0,
+        "gamma": 0.01
+      },
+      {
+        "id": "extra_trees_01",
+        "family": "extra_trees",
+        "max_depth": 6,
+        "min_samples_leaf": 4,
+        "n_estimators": 128
+      },
+      {
+        "id": "extra_trees_02",
+        "family": "extra_trees",
+        "max_depth": 6,
+        "min_samples_leaf": 10,
+        "n_estimators": 128
+      },
+      {
+        "id": "extra_trees_03",
+        "family": "extra_trees",
+        "max_depth": null,
+        "min_samples_leaf": 4,
+        "n_estimators": 128
+      },
+      {
+        "id": "extra_trees_04",
+        "family": "extra_trees",
+        "max_depth": null,
+        "min_samples_leaf": 10,
+        "n_estimators": 128
+      },
+      {
+        "id": "xgboost_01",
+        "family": "xgboost",
+        "max_depth": 2,
+        "learning_rate": 0.03,
+        "n_estimators": 160
+      },
+      {
+        "id": "xgboost_02",
+        "family": "xgboost",
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "n_estimators": 160
+      },
+      {
+        "id": "xgboost_03",
+        "family": "xgboost",
+        "max_depth": 4,
+        "learning_rate": 0.03,
+        "n_estimators": 160
+      },
+      {
+        "id": "xgboost_04",
+        "family": "xgboost",
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "n_estimators": 160
+      },
+      {
+        "id": "catboost_01",
+        "family": "catboost",
+        "depth": 4,
+        "l2_leaf_reg": 3,
+        "iterations": 160
+      },
+      {
+        "id": "catboost_02",
+        "family": "catboost",
+        "depth": 4,
+        "l2_leaf_reg": 10,
+        "iterations": 160
+      },
+      {
+        "id": "catboost_03",
+        "family": "catboost",
+        "depth": 6,
+        "l2_leaf_reg": 3,
+        "iterations": 160
+      },
+      {
+        "id": "catboost_04",
+        "family": "catboost",
+        "depth": 6,
+        "l2_leaf_reg": 10,
+        "iterations": 160
+      }
+    ],
+    "E04": [
+      {
+        "id": "tabnet_01_pca16",
+        "family": "tabnet",
+        "width": 8,
+        "n_steps": 3,
+        "learning_rate": 0.02,
+        "epochs": 50,
+        "lambda_sparse": 0.001,
+        "pca_components": 16
+      },
+      {
+        "id": "tabnet_01_pca32",
+        "family": "tabnet",
+        "width": 8,
+        "n_steps": 3,
+        "learning_rate": 0.02,
+        "epochs": 50,
+        "lambda_sparse": 0.001,
+        "pca_components": 32
+      },
+      {
+        "id": "tabnet_02_pca16",
+        "family": "tabnet",
+        "width": 8,
+        "n_steps": 3,
+        "learning_rate": 0.02,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 16
+      },
+      {
+        "id": "tabnet_02_pca32",
+        "family": "tabnet",
+        "width": 8,
+        "n_steps": 3,
+        "learning_rate": 0.02,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 32
+      },
+      {
+        "id": "tabnet_03_pca16",
+        "family": "tabnet",
+        "width": 16,
+        "n_steps": 3,
+        "learning_rate": 0.01,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 16
+      },
+      {
+        "id": "tabnet_03_pca32",
+        "family": "tabnet",
+        "width": 16,
+        "n_steps": 3,
+        "learning_rate": 0.01,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 32
+      },
+      {
+        "id": "tabnet_04_pca16",
+        "family": "tabnet",
+        "width": 16,
+        "n_steps": 5,
+        "learning_rate": 0.02,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 16
+      },
+      {
+        "id": "tabnet_04_pca32",
+        "family": "tabnet",
+        "width": 16,
+        "n_steps": 5,
+        "learning_rate": 0.02,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 32
+      },
+      {
+        "id": "tabnet_05_pca16",
+        "family": "tabnet",
+        "width": 32,
+        "n_steps": 3,
+        "learning_rate": 0.01,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 16
+      },
+      {
+        "id": "tabnet_05_pca32",
+        "family": "tabnet",
+        "width": 32,
+        "n_steps": 3,
+        "learning_rate": 0.01,
+        "epochs": 150,
+        "lambda_sparse": 0.001,
+        "pca_components": 32
+      },
+      {
+        "id": "tabnet_06_pca16",
+        "family": "tabnet",
+        "width": 32,
+        "n_steps": 5,
+        "learning_rate": 0.005,
+        "epochs": 300,
+        "lambda_sparse": 0.001,
+        "pca_components": 16
+      },
+      {
+        "id": "tabnet_06_pca32",
+        "family": "tabnet",
+        "width": 32,
+        "n_steps": 5,
+        "learning_rate": 0.005,
+        "epochs": 300,
+        "lambda_sparse": 0.001,
+        "pca_components": 32
+      }
+    ],
+    "E05": [
+      {
+        "id": "tabpfn_e4_pca16",
+        "family": "tabpfn",
+        "n_estimators": 4,
+        "pca_components": 16
+      },
+      {
+        "id": "tabpfn_e4_pca32",
+        "family": "tabpfn",
+        "n_estimators": 4,
+        "pca_components": 32
+      },
+      {
+        "id": "tabpfn_e4_pca64",
+        "family": "tabpfn",
+        "n_estimators": 4,
+        "pca_components": 64
+      },
+      {
+        "id": "tabpfn_e8_pca16",
+        "family": "tabpfn",
+        "n_estimators": 8,
+        "pca_components": 16
+      },
+      {
+        "id": "tabpfn_e8_pca32",
+        "family": "tabpfn",
+        "n_estimators": 8,
+        "pca_components": 32
+      },
+      {
+        "id": "tabpfn_e8_pca64",
+        "family": "tabpfn",
+        "n_estimators": 8,
+        "pca_components": 64
+      },
+      {
+        "id": "tabpfn_e16_pca16",
+        "family": "tabpfn",
+        "n_estimators": 16,
+        "pca_components": 16
+      },
+      {
+        "id": "tabpfn_e16_pca32",
+        "family": "tabpfn",
+        "n_estimators": 16,
+        "pca_components": 32
+      },
+      {
+        "id": "tabpfn_e16_pca64",
+        "family": "tabpfn",
+        "n_estimators": 16,
+        "pca_components": 64
+      }
+    ]
+  },
+  "original_environments": {
+    "tabnet": {
+      "numpy": "1.23.5",
+      "scipy": "1.10.0",
+      "scikit-learn": "1.2.1",
+      "threadpoolctl": "2.2.0",
+      "torch": "2.5.1+cu121",
+      "pytorch-tabnet": "4.1.0"
+    },
+    "tabpfn": {
+      "numpy": "1.23.5",
+      "scipy": "1.11.4",
+      "scikit-learn": "1.4.2",
+      "threadpoolctl": "2.2.0",
+      "torch": "2.5.1+cu121",
+      "tabpfn": "9.2.0",
+      "pandas": "1.5.3",
+      "joblib": "1.4.2",
+      "skrub": "0.7.2",
+      "einops": "0.8.2",
+      "safetensors": "0.7.0",
+      "lightgbm": "4.7.0",
+      "huggingface-hub": "1.7.1"
+    },
+    "ensemble": {
+      "numpy": "1.23.5",
+      "scipy": "1.10.0",
+      "scikit-learn": "1.2.1",
+      "threadpoolctl": "2.2.0",
+      "xgboost": "2.1.4",
+      "catboost": "1.2.8",
+      "matplotlib": "3.7.2"
+    }
+  },
+  "note": "Recorded local follow-ups; configurations retain original grids. Two observed-only anxiety analyses are included as supplementary ensemble checks. Completed-fold counts describe archived runs, not newly reproduced results."
+}
